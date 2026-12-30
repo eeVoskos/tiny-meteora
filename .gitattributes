@@ -1,0 +1,2 @@
+publishing/** binary -diff -merge linguist-generated=true
+publishing/*.md text diff linguist-generated=true
